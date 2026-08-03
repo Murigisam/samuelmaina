@@ -2,7 +2,7 @@
 # Hi, I'm Samuel.
  I am a Software engineering graduate focused on building practical solutions through software, automation, and data.
  
-## Currently learning: 
+## Currently learning and working on: 
 - Full-stack development 
 - AI automation
 - Data analytics
